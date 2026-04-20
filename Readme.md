@@ -95,7 +95,6 @@ Acessos via chaves criptográficas são o padrão ouro de segurança.
 
 5. Tabela de Comandos Úteis de Manutenção:
 
-	Comando	                Descrição
 	ufw status numbered:	Lista as regras com índices (útil para apagar uma regra específica).
 	ufw delete [número]:	Remove uma regra específica da tabela do firewall.
 	service ssh restart:	Reinicia o SSH, necessário após qualquer edição no sshd_config.
